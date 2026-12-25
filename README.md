@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey folks, I'm JapanByrd
 
-<!--
-**JapanByrd/JapanByrd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Here for the commits. Android developer.
 
-Here are some ideas to get you started:
+> Good evening! Data scientist • Go & PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Python` · `TypeScript` · `JavaScript & React` · `Python & Django` · `Python & Flask` · `C & Linux`
+
+### About me
+
+- 🗣️ Speaks Hebrew, Danish & a bit of Mandarin
+- 🎯 Interested in developer tooling and CLI design
+
+### Off-screen
+
+- Enjoys tabletop RPGs
+- Collecting hobbies faster than time
+
+_That's all for now — have a great day._
